@@ -1,0 +1,10 @@
+{
+  "num_servers": 48,
+  "num_services": 400,
+  "steps": 100,
+  "seed": 0,
+  "overload_threshold": 0.9,
+  "low_load_threshold": 0.6,
+  "migration_cost_wh": 0.02,
+  "step_minutes": 1.0
+}
